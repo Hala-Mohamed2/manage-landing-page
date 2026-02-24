@@ -11,12 +11,12 @@ return (
     <div>
         <div className="container relative flex items-center justify-between py-9">
 
-        <div className="flex items-center justify-between w-full">
+        <div className="flex items-center justify-between w-full md:w-[20%]">
             <img src="./images/logo.svg" alt="" />
             {!show &&(<img onClick={()=> setShow(!show)} className="cursor-pointer md:hidden" src="./images/icon-hamburger.svg" alt="" />)}
             {show&& (<img onClick={()=> setShow(false)} className="cursor-pointer md:hidden"  src="./images/icon-close.svg" alt="" />)}
         </div>
-        <div className="text-gray-700 text-sm hidden md:flex gap-8 font-medium">
+        <div className="text-gray-700 text-sm hidden md:flex gap-6 font-medium">
             <a href="">Pricing</a>
             <a href="">Product</a>
             <a href="">About Us</a>

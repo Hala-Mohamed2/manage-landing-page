@@ -50,9 +50,9 @@ return (
         </div>
 
         <div className='flex flex-col  gap-16'>
-            <form  className='flex ' onSubmit={handleSupmit}>
+            <form  className='flex gap-2' onSubmit={handleSupmit}>
                 <input value={email} onChange={(e)=> setEmail(e.target.value)} className='bg-white text-gray-500 text-sm rounded-3xl py-3 px-6' type="text" placeholder='Updates in your inbox...' />
-                <button className='bg-orange-700 text-white py-2 ml-4 px-6 text-sm cursor-pointer rounded-3xl'>Go</button>
+                <button className='bg-orange-700 text-white py-2 md:ml-4 px-6 text-sm cursor-pointer rounded-3xl'>Go</button>
                 {error&& (<p className="text-[12px] pt-2 pl-3 text-red-800 font-medium">{error}</p>)}
             </form>
             <p className='text-gray-500 text-[12px] hidden md:flex'>Copyright 2025.All Rights Reserved</p>
