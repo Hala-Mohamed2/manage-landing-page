@@ -49,7 +49,7 @@ return (
             </div>
         </div>
 
-        <div className='flex flex-col  gap-16'>
+        <div className='flex flex-col  md:gap-16'>
             <form  className='flex gap-2' onSubmit={handleSupmit}>
                 <input value={email} onChange={(e)=> setEmail(e.target.value)} className='bg-white text-gray-500 text-sm rounded-3xl py-3 px-6' type="text" placeholder='Updates in your inbox...' />
                 <button className='bg-orange-700 text-white py-2 md:ml-4 px-6 text-sm cursor-pointer rounded-3xl'>Go</button>
